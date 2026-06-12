@@ -1,0 +1,12 @@
+label,train,valid,total
+Late_blight,3113,792,3905
+healthy,3051,805,3856
+Septoria_leaf_spot,2882,746,3628
+Bacterial_spot,2826,732,3558
+Leaf_Mold,2754,739,3493
+Early_blight,2455,643,3098
+Tomato_mosaic_virus,2153,584,2737
+Tomato_Yellow_Leaf_Curl_Virus,2039,498,2537
+Target_Spot,1827,457,2284
+Spider_mites Two-spotted_spider_mite,1747,435,2182
+powdery_mildew,1004,252,1256

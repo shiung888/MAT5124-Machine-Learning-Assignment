@@ -1,0 +1,6 @@
+# Dataset too large for GitHub (>100MB limit)
+Tomato Leaves.zip
+
+# Python cache
+__pycache__/
+*.pyc
