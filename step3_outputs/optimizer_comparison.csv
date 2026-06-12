@@ -1,0 +1,4 @@
+optimizer,lr,best_val_acc,final_train_acc,final_val_loss,time_min
+rmsprop,0.001,0.7853,0.7336,0.6662,12.8
+sgd,0.01,0.77,0.7099,0.6827,8.7
+adam,0.001,0.7683,0.7335,0.675,6.0
